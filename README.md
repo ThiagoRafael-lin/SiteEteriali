@@ -4,7 +4,7 @@ Eteriali é um site que apresenta uma marca inovadora que transforma materiais o
 
 ## 🌐 Acesso ao Site
 
-O site estará disponível online em breve.
+https://site-eteriali.vercel.app/
 
 ## 🛠 Tecnologias Utilizadas
 
